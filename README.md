@@ -24,13 +24,13 @@ O objetivo deste perfil no GitHub é compartilhar meus projetos práticos de pro
 
 <p align="center">
     <a href="https://github.com/LuizEduardoMarchi/CashTrailApp">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=LuizEduardoMarchi&repo=CashTrailApp&theme=codeSTACKr&hide_border=false&bg_color=1a1b26&description_lines_count=3" alt="CashTrailApp"/>
+        <img src="https://github-stats-extended.vercel.app/api/pin/?username=LuizEduardoMarchi&repo=CashTrailApp&theme=codeSTACKr&hide_border=false&bg_color=1a1b26&description_lines_count=3" alt="CashTrailApp"/>
     </a>
     <a href="https://github.com/LuizEduardoMarchi/build-better-github-repos">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=LuizEduardoMarchi&repo=build-better-github-repos&theme=codeSTACKr&hide_border=false&bg_color=1a1b26&description_lines_count=3" alt="build-better-github-repos"/>
+        <img src="https://github-stats-extended.vercel.app/api/pin/?username=LuizEduardoMarchi&repo=build-better-github-repos&theme=codeSTACKr&hide_border=false&bg_color=1a1b26&description_lines_count=3" alt="build-better-github-repos"/>
     </a>
     <a href="https://github.com/LuizEduardoMarchi/software-engineering-assignments">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=LuizEduardoMarchi&repo=software-engineering-assignments&theme=codeSTACKr&hide_border=false&bg_color=1a1b26&description_lines_count=3" alt="software-engineering-assignments"/>
+        <img src="https://github-stats-extended.vercel.app/api/pin/?username=LuizEduardoMarchi&repo=software-engineering-assignments&theme=codeSTACKr&hide_border=false&bg_color=1a1b26&description_lines_count=3" alt="software-engineering-assignments"/>
     </a>
 </p>
 
